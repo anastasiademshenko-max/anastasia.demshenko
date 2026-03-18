@@ -1,0 +1,134 @@
+body {
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#fff;
+    color:#111;
+}
+
+/* ШАПКА */
+header {
+    text-align:center;
+    padding:80px 20px;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url('https://picsum.photos/1200/500');
+    background-size:cover;
+    color:#fff;
+}
+
+header h1 {
+    font-weight:300;
+    font-size:40px;
+}
+
+header p {
+    opacity:0.8;
+}
+
+/* МЕНЮ */
+nav {
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    border-bottom:1px solid #eee;
+    background:#fff;
+}
+
+nav a {
+    text-decoration:none;
+    color:#111;
+    letter-spacing:1px;
+}
+
+nav a:hover {
+    opacity:0.5;
+}
+
+/* ОСНОВА */
+main {
+    padding:40px;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* ТЕКСТ */
+.title {
+    text-align:center;
+    margin:40px 0 20px;
+}
+
+.welcome {
+    text-align:center;
+    max-width:600px;
+    margin:auto;
+}
+
+/* ТОВАРИ */
+.products {
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:center;
+}
+
+/* КАРТКА */
+.product {
+    width:240px;
+    position:relative;
+    overflow:hidden;
+    text-align:center;
+    transition:0.4s;
+}
+
+.product img {
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+/* затемнення */
+.overlay {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:250px;
+    background:rgba(0,0,0,0.3);
+    opacity:0;
+    transition:0.4s;
+}
+
+.product:hover .overlay {
+    opacity:1;
+}
+
+.product:hover {
+    transform:translateY(-5px);
+}
+
+/* кнопки */
+button {
+    border:1px solid #111;
+    background:#fff;
+    padding:10px;
+    cursor:pointer;
+    margin-top:10px;
+    transition:0.3s;
+}
+
+button:hover {
+    background:#111;
+    color:#fff;
+}
+
+/* анімація */
+.fade-in {
+    opacity:0;
+    transform:translateY(30px);
+    transition:0.8s;
+}
+
+.fade-in.show {
+    opacity:1;
+    transform:translateY(0);
+}

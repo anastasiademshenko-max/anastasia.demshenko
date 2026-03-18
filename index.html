@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Інтернет-магазин техніки</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Інтернет-магазин техніки</h1>
+    <p>Сучасна техніка для твого життя</p>
+</header>
+
+<nav>
+    <a href="#">Головна</a>
+    <a href="#products">Товари</a>
+    <a href="#cart">Кошик</a>
+</nav>
+
+<main>
+
+<section class="welcome fade-in">
+    <h2>Ласкаво просимо!</h2>
+    <p>
+        Наш магазин пропонує смартфони, ноутбуки, планшети та іншу сучасну техніку.
+        Обирай якість та стиль разом з нами.
+    </p>
+</section>
+
+<h2 class="title">Товари</h2>
+
+<div class="products">
+
+<div class="product fade-in">
+    <img src="images/t.jpg">
+    <div class="overlay"></div>
+    <h3>Смартфон X500</h3>
+    <p>6.5" | 128 ГБ | 48МП</p>
+    <span>₴ 8,499</span>
+    <button onclick="addToCart('Смартфон X500', 8499)">Купити</button>
+</div>
+
+<div class="product fade-in">
+    <img src="images/not.jpg">
+    <div class="overlay"></div>
+    <h3>Ноутбук ProBook</h3>
+    <p>Intel i5 | 512 ГБ SSD</p>
+    <span>₴ 17,990</span>
+    <button onclick="addToCart('Ноутбук ProBook', 17990)">Купити</button>
+</div>
+
+<div class="product fade-in">
+    <img src="images/g.jpg">
+    <div class="overlay"></div>
+    <h3>Навушники</h3>
+    <p>Bluetooth | ANC</p>
+    <span>₴ 3,299</span>
+    <button onclick="addToCart('Навушники', 3299)">Купити</button>
+</div>
+
+<div class="product fade-in">
+    <img src="images/p.jpg">
+    <div class="overlay"></div>
+    <h3>Планшет Tab S8</h3>
+    <p>10" | 128 ГБ</p>
+    <span>₴ 12,499</span>
+    <button onclick="addToCart('Планшет Tab S8', 12499)">Купити</button>
+</div>
+
+</div>
+
+<h2 id="cart" class="title">Кошик</h2>
+<ul id="cartItems"></ul>
+<p id="cartTotal"></p>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
